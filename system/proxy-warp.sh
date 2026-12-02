@@ -274,6 +274,58 @@ googlevideo.com
 ggpht.com
 yt3.ggpht.com
 gvt2.com
+# ===== TIKTOK =====
+tiktok.com
+www.tiktok.com
+m.tiktok.com
+tiktokv.com
+tiktokv.us
+tiktokv.eu
+tiktokw.us
+tiktokw.eu
+tiktokapis.com
+tiktok-row.net
+tiktok-usts.com
+musical.ly
+# ===== TIKTOK API SERVICES =====
+api.tiktokv.com
+api2.musical.ly
+api-h2.tiktokv.com
+log.tiktokv.com
+log2.tiktokv.com
+mon.tiktok.com
+im-api.tiktok.com
+im-ws.tiktok.com
+search.tiktokv.com
+webcast.tiktokv.com
+oec-api.tiktokv.com
+analytics.tiktok.com
+ads.tiktok.com
+business-api.tiktok.com
+# ===== VIDEO CDN MEDIA =====
+tiktokcdn.com
+tiktokcdn-us.com
+tiktokcdn-eu.com
+tiktokcdn-in.com
+ttwstatic.com
+ttlivecdn.com
+ttcdn-us.com
+tiktokstaticb.com
+ibyteimg.com
+ibytedtos.com
+byteimg.com
+pstatp.com
+muscdn.com
+# ===== BYTEDANCE =====
+byteoversea.com
+byteoversea.net
+isnssdk.com
+sgsnssdk.com
+byteintl.com
+byteintl.net
+byteicdn.com
+bytedapm.com
+pangle-ads.com
 EOF
 }
 
