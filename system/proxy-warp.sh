@@ -326,6 +326,12 @@ byteintl.net
 byteicdn.com
 bytedapm.com
 pangle-ads.com
+# ===== GXBANK =====
+gxbank.my
+www.gxbank.my
+help.gxbank.my
+gxbank.onelink.me
+gxbank.net
 EOF
 }
 
