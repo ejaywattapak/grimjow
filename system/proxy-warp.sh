@@ -332,6 +332,7 @@ www.gxbank.my
 help.gxbank.my
 gxbank.onelink.me
 gxbank.net
+api.prd.g-bank.app
 EOF
 }
 
