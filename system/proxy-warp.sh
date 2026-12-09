@@ -333,6 +333,29 @@ help.gxbank.my
 gxbank.onelink.me
 gxbank.net
 api.prd.g-bank.app
+# ===== SHOPEE =====
+shopee.com.my
+www.shopee.com.my
+mall.shopee.com.my
+seller.shopee.com.my
+help.shopee.com.my
+careers.shopee.com
+shopee.sg
+api.shopee.com.my
+bff.nest-api.shopee.com.my
+cf.shopee.com.my
+df.infra.shopee.com.my
+chatbot.shopee.com.my
+chatroom-live.shopee.com.my
+cschat.shopee.com.my
+apm.tracking.shopee.com.my
+dp.tracking.shopee.com.my
+susercontent.com
+down-my.img.susercontent.com
+cdnid.sp-cdn.susercontent.com
+sp-cdn.susercontent.com
+shopeemobile.com
+deo.shopeemobile.com
 EOF
 }
 
