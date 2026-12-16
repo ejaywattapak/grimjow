@@ -384,11 +384,6 @@ accounts.google.com
 chat-ws.x.com
 pscp.tv
 video.pscp.tv
-domain:x.com
-domain:twitter.com
-domain:twimg.com
-domain:t.co
-domain:pscp.tv
 EOF
 }
 
